@@ -1,0 +1,378 @@
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap');
+
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family:'Crimson Text';
+}
+
+
+/* START OF NAVBAR*/
+
+.custom-navbar{
+
+    padding-top: 15px;
+    padding-bottom: 15px;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.navbar-brand {
+    font-size: 33px;
+    
+}
+
+
+/* END OF NAVBAR*/
+
+
+/*START OF REGISTER*/
+
+
+.body-register {
+    
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(../css/images/bg_login.jpg);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    overflow: hidden;
+}
+
+.register-form-group {
+    
+    width: 500px;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 25px 40px;
+    border-radius: 10px;
+    color: #ffffff;
+    background-color: #6e12298c;
+    
+
+
+}
+
+.register-form-group img{
+
+    width: 100px;
+    height: 100px;
+    max-width: 100%;
+    max-height: 100%;
+    display: block;
+    margin: 0 auto;
+    
+}
+
+.register-form-error-message{
+
+color: red; 
+font-weight: bold; 
+margin-bottom: 20px; 
+text-align: center;
+
+}
+
+
+.register-form-group h1 {
+
+    
+    text-align: center;
+    margin-bottom: 24px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.register-form-group h2 {
+
+    text-align: center;
+    margin-bottom: 24px;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+
+.register-form-group p {
+
+    margin: 0 0 8px 0;
+}
+
+
+.register-form-group input[type="text"] {
+    width: 100%;
+    height: 40px;
+    border-radius: 6px;
+    font-size: large;
+    margin-bottom: 18px;
+    padding: 0 10px;
+    border: none;
+}
+
+
+.register-form-group input[type="submit"] {
+    width: 100%;
+    height: 40px;
+    margin: 22px auto 0 auto;
+    border-radius: 10px;
+    font-size: large;
+    display: block;
+    background-color: #363636;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.register-form-group input[type="submit"]:hover {
+    background-color: #252525;
+}
+
+
+.register-form-group a{
+
+    text-decoration: none;
+    color: #05be1e;
+    
+}
+
+.register-form-group a:hover{
+
+    color: rgb(4, 114, 9);
+    text-decoration: underline;
+
+}
+
+.register-error{
+
+     color: red;               /* Set text color */
+    font-family: Arial, sans-serif;  /* Change font */
+    font-size: 16px;          /* Adjust size */
+    text-align: center;       /* Center text */
+    margin-bottom: 15px;      /* Space below error */
+    font-weight: bold;        /* Make it bold */
+}
+
+
+/*END OF REGISTER SECTION*/
+
+/*START OF LOGIN*/
+
+
+.body-login {
+
+
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(../css/images/bg_login.jpg);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    overflow: hidden;
+
+}
+
+.login-form-group {
+    
+    width: 500px;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 25px 40px;
+    border-radius: 10px;
+    color: #ffffff;
+    background-color: #6e12298c;
+
+
+}
+
+.login-form-group img{
+
+    width: 100px;
+    height: 100px;
+    max-width: 100%;
+    max-height: 100%;
+    display: block;
+    margin: 0 auto;
+    
+}
+
+.login-form-group h1 {
+    
+    text-align: center;
+    margin-bottom: 24px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+
+
+.login-form-group h2 {
+    
+    text-align: center;
+    margin-bottom: 24px;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.login-form-group p {
+
+    margin: 0 0 8px 0;
+}
+
+
+.login-form-group input[type="text"] {
+    width: 100%;
+    height: 40px;
+    border-radius: 6px;
+    font-size: large;
+    margin-bottom: 18px;
+    padding: 0 10px;
+    border: none;
+}
+
+
+.login-form-group input[type="submit"] {
+    width: 100%;
+    height: 40px;
+    margin: 22px auto 0 auto;
+    border-radius: 10px;
+    font-size: large;
+    display: block;
+    background-color: #363636;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.login-form-group input[type="submit"]:hover {
+    background-color: #252525;
+}
+
+.login-form-group a{
+
+    text-decoration: none;
+    color: #05be1e;
+}
+
+.login-form-group a:hover{
+
+    color: rgb(4, 114, 9);
+    text-decoration: underline;
+
+}
+
+.login-error{
+
+     color: red;               /* Set text color */
+    font-family: Arial, sans-serif;  /* Change font */
+    font-size: 16px;          /* Adjust size */
+    text-align: center;       /* Center text */
+    margin-bottom: 15px;      /* Space below error */
+    font-weight: bold;        /* Make it bold */
+}
+
+/*END OF LOG IN PAGE*/
+
+/*START OF SUCCESS PAGE*/
+
+.body-success {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;   /* vertical centering */
+    align-items: center;       /* horizontal centering */
+    min-height: 100vh;
+    text-align: center;
+    background-image: url(../css/images/bg_login.jpg);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    overflow: hidden;
+
+}
+
+.body-success h1{
+
+
+    
+    font-size: 40px;
+    color: rgb(0, 185, 40);
+
+
+}
+
+.body-success h2{
+
+    
+    font-size: 30px;
+    color: rgb(255, 255, 255);
+
+
+}
+
+.success-box {
+
+    width: 800px;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 25px 0px;
+    border-radius: 10px;
+    background-color: #00000046;
+}
+
+.success-box img{
+
+    width: 100px;
+    height: 100px;
+    max-width: 100%;
+    max-height: 100%;
+    display: block;
+    margin: 0 auto;
+
+}
+
+/* END OF SUCCESS*/
+
+/*START OF MAIN MENU*/
+
+
+.card-img-fixed {
+
+  height: 200px;            
+  object-fit: cover;          
+  width: 100%;                
+  display: block;
+}
+
+/*END OF MAIN MENU*/
+
+/* START OF PROFILE PAGE*/
+
+.body-profile{
+
+    background-image: url(../css/images/profile_bg.jpg);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+
+}
+
+
+/* END OF PROFILE PAGE */
+
+/* START OF CHART */
+
+.chart-custom{
+
+    width:100%; 
+    max-width:600px; 
+    height:300px; 
+    margin:0 auto;
+
+}
+
+/* END OF CHART */
